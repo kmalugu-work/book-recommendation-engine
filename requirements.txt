@@ -1,0 +1,12 @@
+langchain
+langchain-openai
+langgraph
+
+chromadb
+
+sentence-transformers
+
+streamlit
+
+python-dotenv
+pandas
